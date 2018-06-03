@@ -13,4 +13,5 @@ Finally, this repo+wiki will enable you to:
 2. Control all of them using just one or many PS4 controller/s.
 
 _Additionally_
+
 3. LOCAL CONTROL: by using onboard touch sensors (sensing) and LED (feedback). The current codebase has an option to map motion commands to touch sensors touched.

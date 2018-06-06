@@ -1,6 +1,17 @@
 # Welcome to the ChairBots_ROS_system wiki!
 
-This wiki contains information about ChairBots - robotic chairs. These chairs have a 'hacked' neato robot (we are using Neato-Botvac D80 and this repo contains drivers for this model, we haven't tested these drivers on any newer versions of neatos) and an IKEA chair. This wiki will provide instructions for:
+This wiki is intended to provide userguides and source code for the ChairBot software. It currently includes information about installing and running ROS, controlling one or many chairs with a PS4 controller, and we will continue to add information about sensor installation, and autonomy as we develop them.
+
+Before you explore the software, feel free to visit this [ChairBot Building Guide]...tt
+
+Now that you have your ChairBot, this is what you need to make it do stuff:
+0. [ChairBot Software Overview]
+1. [Installing ROS]
+2. [Controlling ChairBot with a PS4 Controller]
+3. [Controlling multiple ChairBots with P34 Controller]
+4. [Adding an Arduino] 
+
+ - rootic chairs. These chairs have a 'hacked' neato robot (we are using Neato-Botvac D80 and this repo contains drivers for this model, we haven't tested these drivers on any newer versions of neatos) and an IKEA chair. This wiki will provide instructions for:
 
 1. [Parts required](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/1.-Parts-Required) for building the robot.
 2. [Assembly](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/2.-Assembly) guide, esp. for the electronics.

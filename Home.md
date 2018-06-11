@@ -10,7 +10,7 @@ Now that you have your **ChairBot**, this is what you need to make it do stuff:
 1. [Installing ROS]
 2. [Turning ChairBot On]
 3. [Controlling ChairBot with a PS4 Controller]
-4. [Controlling multiple ChairBots with P34 Controller]
+4. [Controlling multiple ChairBots with PS4 Controller]
 5. [Adding an Arduino to ChairBot - Hello World LED!]
 6. [Controlling ChairBot with local Touch Sensors]
 7. [Adjusting Seating with local Touch Sensors]

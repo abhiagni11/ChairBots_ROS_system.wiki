@@ -1,6 +1,6 @@
 # Welcome to the ChairBots_ROS_system wiki!
 
-This wiki is intended to provide userguides and source code for the ChairBot software. It currently includes information about installing and running ROS, controlling one or many chairs with a PS4 controller, and we will continue to add information about sensor installation, and autonomy as we develop them.
+This wiki is intended to provide user guides and source code for the ChairBot software. It currently includes information about installing and running ROS, controlling one or many chairs with a PS4 controller, and we will continue to add information about sensor installation, and autonomy as we develop them.
 
 Before you explore the software, feel free to visit this [ChairBot Building Guide](https://secure.engr.oregonstate.edu/wiki/charisma/index.php/Main/ChairBot-Fabrication)
 

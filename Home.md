@@ -6,6 +6,8 @@ Before you explore the software, feel free to visit this [ChairBot Building Guid
 
 Now that you have your **ChairBot**, this is what you need to make it do stuff:
 
+![](https://github.com/abhiagni11/ChairBots_ROS_system/blob/master/Images-for-WIKI/chairbot-sensors.jpg)
+
 0. [ChairBot Software Overview](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/0.-ChairBot-Software-Overview)
 1. [Installing ROS](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/1.-Installing-and-configuring-ROS)
 2. [Turning ChairBot On](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/2.-Turning-ChairBot-On)

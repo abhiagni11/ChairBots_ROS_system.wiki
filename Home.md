@@ -15,4 +15,4 @@ Now that you have your **ChairBot**, this is what you need to make it do stuff:
 6. [Controlling ChairBot with local Touch Sensors](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/6.-Controlling-ChairBot-with-local-Touch-Sensors)
 7. [Adjusting Seating with local Touch Sensors](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/7.-Adjusting-Seating-with-local-Touch-Sensors)
 
-![](https://github.com/abhiagni11/ChairBots_ROS_system/blob/master/Images-for-WIKI/chairbot-sensors.jpg)
+![](https://github.com/abhiagni11/ChairBots_ROS_system/blob/master/Images-for-WIKI/chairbot.png)

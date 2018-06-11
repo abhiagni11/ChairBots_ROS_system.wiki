@@ -6,11 +6,11 @@ Before you explore the software, feel free to visit this [ChairBot Building Guid
 
 Now that you have your **ChairBot**, this is what you need to make it do stuff:
 
-0. [ChairBot Software Overview]
-1. [Installing ROS]
-2. [Turning ChairBot On]
-3. [Controlling ChairBot with a PS4 Controller]
-4. [Controlling multiple ChairBots with PS4 Controller]
-5. [Adding an Arduino to ChairBot - Hello World LED!]
-6. [Controlling ChairBot with local Touch Sensors]
-7. [Adjusting Seating with local Touch Sensors]
+0. [ChairBot Software Overview](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/0.-ChairBot-Software-Overview)
+1. [Installing ROS](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/1.-Installing-and-configuring-ROS)
+2. [Turning ChairBot On](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/2.-Turning-ChairBot-On)
+3. [Controlling ChairBot with a PS4 Controller](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/3.-Controlling-ChairBot-with-a-PS4-Controller)
+4. [Controlling multiple ChairBots with PS4 Controller](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/4.-Controlling-multiple-ChairBots-with-PS4-Controller)
+5. [Adding an Arduino to ChairBot - Hello World LED!](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/5.-Adding-an-Arduino)
+6. [Controlling ChairBot with local Touch Sensors](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/6.-Controlling-ChairBot-with-local-Touch-Sensors)
+7. [Adjusting Seating with local Touch Sensors](https://github.com/abhiagni11/ChairBots_ROS_system/wiki/7.-Adjusting-Seating-with-local-Touch-Sensors)
